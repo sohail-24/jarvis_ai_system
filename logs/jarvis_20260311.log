@@ -1,0 +1,1013 @@
+[17:08:26] [JARVIS] [INFO] Initializing JARVIS AI System...
+[17:08:26] [JARVIS] [INFO] Loading Voice Assistant module...
+[17:08:27] [VoiceAssistant] [INFO] TTS Engine initialized with voice: com.apple.speech.synthesis.voice.Albert
+[17:08:28] [VoiceAssistant] [INFO] STT Engine initialized
+[17:08:28] [VoiceAssistant] [INFO] TTS loop started
+[17:08:28] [VoiceAssistant] [INFO] STT loop started
+[17:08:28] [VoiceAssistant] [INFO] Voice Assistant initialized
+[17:08:28] [JARVIS] [INFO] Loading Hand Tracking module...
+[17:08:28] [HandTracker] [INFO] Hand Tracker initialized
+[17:08:28] [JARVIS] [INFO] Loading Gesture Recognition module...
+[17:08:28] [GestureRecognizer] [INFO] Gesture Recognizer initialized
+[17:08:28] [JARVIS] [INFO] Loading Cursor Controller module...
+[17:08:28] [CursorController] [INFO] Screen size: 1512x982
+[17:08:28] [CursorController] [INFO] Cursor Controller initialized
+[17:08:28] [JARVIS] [INFO] Loading System Controller module...
+[17:08:28] [SystemController] [INFO] Platform detected: Darwin
+[17:08:28] [SystemController] [INFO] macOS volume control initialized
+[17:08:28] [SystemController] [INFO] System Controller initialized
+[17:08:28] [JARVIS] [INFO] Loading AI Chat Module...
+[17:08:28] [AIChat] [INFO] AI Chat Module initialized
+[17:08:28] [JARVIS] [INFO] Loading Holographic UI...
+[17:08:28] [HolographicUI] [INFO] Holographic UI initialized
+[17:08:28] [JARVIS] [INFO] Loading Jarvis Visuals...
+[17:08:28] [JarvisVisuals] [INFO] Jarvis Visuals initialized
+[17:08:28] [JARVIS] [INFO] JARVIS AI System initialized successfully!
+[17:08:28] [JARVIS] [INFO] Starting JARVIS AI System...
+[17:08:28] [JARVIS] [INFO] Voice assistant thread started
+[17:08:28] [VoiceAssistant] [INFO] Listening for command...
+[17:08:28] [JARVIS] [INFO] Gesture control thread started
+[17:08:28] [JARVIS] [INFO] Entering main processing loop...
+[17:08:49] [JARVIS] [INFO] Initializing JARVIS AI System...
+[17:08:49] [JARVIS] [INFO] Loading Voice Assistant module...
+[17:08:50] [VoiceAssistant] [INFO] TTS Engine initialized with voice: com.apple.speech.synthesis.voice.Albert
+[17:08:51] [VoiceAssistant] [INFO] STT Engine initialized
+[17:08:51] [VoiceAssistant] [INFO] TTS loop started
+[17:08:51] [VoiceAssistant] [INFO] STT loop started
+[17:08:51] [VoiceAssistant] [INFO] Voice Assistant initialized
+[17:08:51] [JARVIS] [INFO] Loading Hand Tracking module...
+[17:08:51] [HandTracker] [INFO] Hand Tracker initialized
+[17:08:51] [JARVIS] [INFO] Loading Gesture Recognition module...
+[17:08:51] [GestureRecognizer] [INFO] Gesture Recognizer initialized
+[17:08:51] [JARVIS] [INFO] Loading Cursor Controller module...
+[17:08:51] [CursorController] [INFO] Screen size: 1512x982
+[17:08:51] [CursorController] [INFO] Cursor Controller initialized
+[17:08:51] [JARVIS] [INFO] Loading System Controller module...
+[17:08:51] [SystemController] [INFO] Platform detected: Darwin
+[17:08:51] [SystemController] [INFO] macOS volume control initialized
+[17:08:51] [SystemController] [INFO] System Controller initialized
+[17:08:51] [JARVIS] [INFO] Loading AI Chat Module...
+[17:08:51] [AIChat] [INFO] AI Chat Module initialized
+[17:08:51] [JARVIS] [INFO] Loading Holographic UI...
+[17:08:51] [HolographicUI] [INFO] Holographic UI initialized
+[17:08:51] [JARVIS] [INFO] Loading Jarvis Visuals...
+[17:08:51] [JarvisVisuals] [INFO] Jarvis Visuals initialized
+[17:08:51] [JARVIS] [INFO] JARVIS AI System initialized successfully!
+[17:08:51] [JARVIS] [INFO] Starting JARVIS AI System...
+[17:08:51] [JARVIS] [INFO] Voice assistant thread started
+[17:08:51] [VoiceAssistant] [INFO] Listening for command...
+[17:08:51] [JARVIS] [INFO] Gesture control thread started
+[17:08:51] [JARVIS] [INFO] Entering main processing loop...
+[17:09:00] [JARVIS] [INFO] Initializing JARVIS AI System...
+[17:09:00] [JARVIS] [INFO] Loading Voice Assistant module...
+[17:09:01] [VoiceAssistant] [INFO] TTS Engine initialized with voice: com.apple.speech.synthesis.voice.Albert
+[17:09:02] [VoiceAssistant] [INFO] STT Engine initialized
+[17:09:02] [VoiceAssistant] [INFO] TTS loop started
+[17:09:02] [VoiceAssistant] [INFO] STT loop started
+[17:09:02] [VoiceAssistant] [INFO] Voice Assistant initialized
+[17:09:02] [JARVIS] [INFO] Loading Hand Tracking module...
+[17:09:02] [HandTracker] [INFO] Hand Tracker initialized
+[17:09:02] [JARVIS] [INFO] Loading Gesture Recognition module...
+[17:09:02] [GestureRecognizer] [INFO] Gesture Recognizer initialized
+[17:09:02] [JARVIS] [INFO] Loading Cursor Controller module...
+[17:09:02] [CursorController] [INFO] Screen size: 1512x982
+[17:09:02] [CursorController] [INFO] Cursor Controller initialized
+[17:09:02] [JARVIS] [INFO] Loading System Controller module...
+[17:09:02] [SystemController] [INFO] Platform detected: Darwin
+[17:09:02] [SystemController] [INFO] macOS volume control initialized
+[17:09:02] [SystemController] [INFO] System Controller initialized
+[17:09:02] [JARVIS] [INFO] Loading AI Chat Module...
+[17:09:02] [AIChat] [INFO] AI Chat Module initialized
+[17:09:02] [JARVIS] [INFO] Loading Holographic UI...
+[17:09:02] [HolographicUI] [INFO] Holographic UI initialized
+[17:09:02] [JARVIS] [INFO] Loading Jarvis Visuals...
+[17:09:02] [JarvisVisuals] [INFO] Jarvis Visuals initialized
+[17:09:02] [JARVIS] [INFO] JARVIS AI System initialized successfully!
+[17:09:02] [JARVIS] [INFO] Starting JARVIS AI System...
+[17:09:02] [JARVIS] [INFO] Voice assistant thread started
+[17:09:02] [JARVIS] [INFO] Gesture control thread started
+[17:09:02] [VoiceAssistant] [INFO] Listening for command...
+[17:09:02] [JARVIS] [INFO] Entering main processing loop...
+[17:09:32] [VoiceAssistant] [INFO] Heard: hello
+[17:10:09] [CursorController] [DEBUG] Mouse down
+[17:10:28] [CursorController] [DEBUG] Mouse up
+[17:11:13] [CursorController] [DEBUG] Scrolling: 22
+[17:11:13] [CursorController] [DEBUG] Scrolling: 78
+[17:11:17] [CursorController] [DEBUG] Mouse down
+[17:11:20] [CursorController] [DEBUG] Scrolling: -31
+[17:11:22] [CursorController] [DEBUG] Scrolling: 88
+[17:11:24] [CursorController] [DEBUG] Mouse up
+[17:11:24] [CursorController] [DEBUG] Mouse down
+[17:11:26] [CursorController] [DEBUG] Mouse up
+[17:12:22] [CursorController] [DEBUG] Mouse down
+[17:12:26] [CursorController] [DEBUG] Scrolling: -115
+[17:12:26] [CursorController] [DEBUG] Mouse up
+[17:12:32] [CursorController] [DEBUG] Mouse down
+[17:12:32] [CursorController] [DEBUG] Mouse up
+[17:12:32] [CursorController] [DEBUG] Mouse down
+[17:12:33] [CursorController] [DEBUG] Mouse up
+[17:12:35] [VoiceAssistant] [INFO] Heard: jhansi tell me a joke
+[17:12:45] [VoiceAssistant] [INFO] Heard: jarvis
+[17:13:01] [VoiceAssistant] [INFO] Heard: jarvis tell me a joke
+[17:13:01] [VoiceAssistant] [INFO] Command detected: tell me a joke
+[17:13:18] [CursorController] [DEBUG] Mouse down
+[17:13:19] [CursorController] [DEBUG] Mouse up
+[17:13:19] [CursorController] [DEBUG] Mouse down
+[17:13:19] [CursorController] [DEBUG] Mouse up
+[17:13:20] [CursorController] [DEBUG] Mouse down
+[17:13:20] [CursorController] [DEBUG] Mouse up
+[17:13:21] [CursorController] [DEBUG] Mouse down
+[17:13:21] [CursorController] [DEBUG] Mouse up
+[17:13:21] [CursorController] [DEBUG] Mouse down
+[17:13:22] [CursorController] [DEBUG] Mouse up
+[17:13:23] [CursorController] [DEBUG] Mouse down
+[17:13:23] [CursorController] [DEBUG] Mouse up
+[17:13:23] [CursorController] [DEBUG] Mouse down
+[17:13:24] [CursorController] [DEBUG] Mouse up
+[17:13:24] [CursorController] [DEBUG] Mouse down
+[17:13:24] [CursorController] [DEBUG] Mouse up
+[17:13:25] [CursorController] [DEBUG] Mouse down
+[17:13:26] [CursorController] [DEBUG] Mouse up
+[17:13:26] [CursorController] [DEBUG] Mouse down
+[17:13:27] [CursorController] [DEBUG] Mouse up
+[17:13:27] [CursorController] [DEBUG] Mouse down
+[17:13:27] [CursorController] [DEBUG] Mouse up
+[17:13:28] [CursorController] [DEBUG] Mouse down
+[17:13:36] [CursorController] [DEBUG] Mouse up
+[17:13:40] [CursorController] [DEBUG] Mouse down
+[17:13:40] [CursorController] [DEBUG] Mouse up
+[17:14:40] [JARVIS] [INFO] Shutdown signal received. Stopping JARVIS...
+[17:14:40] [JARVIS] [INFO] Shutting down JARVIS AI System...
+[17:14:40] [VoiceAssistant] [INFO] Cleaning up Voice Assistant...
+[17:14:40] [HandTracker] [INFO] Cleaning up Hand Tracker...
+[17:14:40] [CursorController] [INFO] Cleaning up Cursor Controller...
+[17:14:40] [JARVIS] [INFO] JARVIS AI System shutdown complete.
+[18:14:20] [JARVIS] [INFO] Initializing JARVIS AI System...
+[18:14:20] [JARVIS] [INFO] Loading Voice Assistant module...
+[18:14:21] [VoiceAssistant] [INFO] TTS Engine initialized with voice: com.apple.speech.synthesis.voice.Albert
+[18:14:22] [VoiceAssistant] [INFO] STT Engine initialized
+[18:14:22] [VoiceAssistant] [INFO] TTS loop started
+[18:14:22] [VoiceAssistant] [INFO] STT loop started
+[18:14:22] [VoiceAssistant] [INFO] Voice Assistant initialized
+[18:14:22] [JARVIS] [INFO] Loading Hand Tracking module...
+[18:14:22] [HandTracker] [INFO] Hand Tracker initialized
+[18:14:22] [JARVIS] [INFO] Loading Gesture Recognition module...
+[18:14:22] [GestureRecognizer] [INFO] Gesture Recognizer initialized
+[18:14:22] [JARVIS] [INFO] Loading Cursor Controller module...
+[18:14:22] [CursorController] [INFO] Screen size: 1512x982
+[18:14:22] [CursorController] [INFO] Cursor Controller initialized
+[18:14:22] [JARVIS] [INFO] Loading System Controller module...
+[18:14:22] [SystemController] [INFO] Platform detected: Darwin
+[18:14:22] [SystemController] [INFO] macOS volume control initialized
+[18:14:22] [SystemController] [INFO] System Controller initialized
+[18:14:22] [JARVIS] [INFO] Loading AI Chat Module...
+[18:14:22] [AIChat] [INFO] AI Chat Module initialized
+[18:14:22] [JARVIS] [INFO] Loading Holographic UI...
+[18:14:22] [HolographicUI] [INFO] Holographic UI initialized
+[18:14:22] [JARVIS] [INFO] Loading Jarvis Visuals...
+[18:14:22] [JarvisVisuals] [INFO] Jarvis Visuals initialized
+[18:14:22] [JARVIS] [INFO] JARVIS AI System initialized successfully!
+[18:14:22] [JARVIS] [INFO] Starting JARVIS AI System...
+[18:14:22] [JARVIS] [INFO] Voice assistant thread started
+[18:14:22] [VoiceAssistant] [INFO] Listening for command...
+[18:14:22] [JARVIS] [INFO] Gesture control thread started
+[18:14:22] [JARVIS] [INFO] Entering main processing loop...
+[18:14:27] [VoiceAssistant] [WARNING] Could not understand audio
+[18:14:27] [VoiceAssistant] [INFO] Listening for command...
+[18:14:29] [VoiceAssistant] [WARNING] Could not understand audio
+[18:14:29] [VoiceAssistant] [INFO] Listening for command...
+[18:14:32] [VoiceAssistant] [INFO] Command recognized: tell me a joke
+[18:14:32] [JARVIS] [INFO] Voice command received: tell me a joke
+[18:14:32] [VoiceAssistant] [INFO] Listening for command...
+[18:14:39] [VoiceAssistant] [WARNING] Could not understand audio
+[18:14:39] [VoiceAssistant] [INFO] Listening for command...
+[18:14:42] [VoiceAssistant] [WARNING] Could not understand audio
+[18:14:42] [VoiceAssistant] [INFO] Listening for command...
+[18:14:55] [VoiceAssistant] [WARNING] Could not understand audio
+[18:14:55] [VoiceAssistant] [INFO] Listening for command...
+[18:14:59] [VoiceAssistant] [WARNING] Could not understand audio
+[18:14:59] [VoiceAssistant] [INFO] Listening for command...
+[18:15:04] [VoiceAssistant] [WARNING] Could not understand audio
+[18:15:04] [VoiceAssistant] [INFO] Listening for command...
+[18:15:07] [VoiceAssistant] [WARNING] Could not understand audio
+[18:15:07] [VoiceAssistant] [INFO] Listening for command...
+[18:15:18] [VoiceAssistant] [WARNING] Could not understand audio
+[18:15:18] [VoiceAssistant] [INFO] Listening for command...
+[18:15:25] [VoiceAssistant] [WARNING] Could not understand audio
+[18:15:25] [VoiceAssistant] [INFO] Listening for command...
+[18:15:40] [VoiceAssistant] [WARNING] Could not understand audio
+[18:15:40] [VoiceAssistant] [INFO] Listening for command...
+[18:15:43] [VoiceAssistant] [WARNING] Could not understand audio
+[18:15:43] [VoiceAssistant] [INFO] Listening for command...
+[18:15:47] [VoiceAssistant] [WARNING] Could not understand audio
+[18:15:47] [VoiceAssistant] [INFO] Listening for command...
+[18:15:52] [VoiceAssistant] [WARNING] Could not understand audio
+[18:15:52] [VoiceAssistant] [INFO] Listening for command...
+[18:15:58] [VoiceAssistant] [WARNING] Could not understand audio
+[18:15:58] [VoiceAssistant] [INFO] Listening for command...
+[18:15:58] [JARVIS] [INFO] Shutdown signal received. Stopping JARVIS...
+[18:15:58] [JARVIS] [INFO] Shutting down JARVIS AI System...
+[18:15:58] [VoiceAssistant] [INFO] Cleaning up Voice Assistant...
+[18:15:58] [HandTracker] [INFO] Cleaning up Hand Tracker...
+[18:15:58] [CursorController] [INFO] Cleaning up Cursor Controller...
+[18:15:58] [JARVIS] [INFO] JARVIS AI System shutdown complete.
+[19:09:25] [JARVIS] [INFO] Initializing JARVIS AI System...
+[19:09:25] [JARVIS] [INFO] Loading Voice Assistant module...
+[19:09:25] [VoiceAssistant] [INFO] TTS Engine initialized with voice: com.apple.speech.synthesis.voice.Albert
+[19:09:27] [VoiceAssistant] [INFO] STT Engine initialized
+[19:09:27] [VoiceAssistant] [INFO] TTS loop started
+[19:09:27] [VoiceAssistant] [INFO] STT loop started
+[19:09:27] [VoiceAssistant] [INFO] Voice Assistant initialized
+[19:09:27] [JARVIS] [INFO] Loading Hand Tracking module...
+[19:09:27] [HandTracker] [INFO] Hand Tracker initialized
+[19:09:27] [JARVIS] [INFO] Loading Gesture Recognition module...
+[19:09:27] [GestureRecognizer] [INFO] Gesture Recognizer initialized
+[19:09:27] [JARVIS] [INFO] Loading Cursor Controller module...
+[19:09:27] [CursorController] [INFO] Screen size: 1512x982
+[19:09:27] [CursorController] [INFO] Cursor Controller initialized
+[19:09:27] [JARVIS] [INFO] Loading System Controller module...
+[19:09:27] [SystemController] [INFO] Platform detected: Darwin
+[19:09:27] [SystemController] [INFO] macOS volume control initialized
+[19:09:27] [SystemController] [INFO] System Controller initialized
+[19:09:27] [JARVIS] [INFO] Loading AI Chat Module...
+[19:09:27] [AIChat] [INFO] AI Chat Module initialized
+[19:09:27] [JARVIS] [INFO] Loading Holographic UI...
+[19:09:27] [HolographicUI] [INFO] Holographic UI initialized
+[19:09:27] [JARVIS] [INFO] Loading Jarvis Visuals...
+[19:09:27] [JarvisVisuals] [INFO] Jarvis Visuals initialized
+[19:09:27] [JARVIS] [INFO] JARVIS AI System initialized successfully!
+[19:09:27] [JARVIS] [INFO] Starting JARVIS AI System...
+[19:09:27] [JARVIS] [INFO] Voice assistant thread started
+[19:09:27] [JARVIS] [INFO] Gesture control thread started
+[19:09:27] [VoiceAssistant] [INFO] Listening for command...
+[19:09:27] [JARVIS] [INFO] Entering main processing loop...
+[19:09:31] [VoiceAssistant] [WARNING] Could not understand audio
+[19:09:31] [VoiceAssistant] [INFO] Listening for command...
+[19:09:33] [VoiceAssistant] [WARNING] Could not understand audio
+[19:09:33] [VoiceAssistant] [INFO] Listening for command...
+[19:09:35] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:35] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:35] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:35] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:35] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:35] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:35] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:36] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:36] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:36] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:36] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:36] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:36] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:36] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:36] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:36] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:36] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:36] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:36] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:36] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:36] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:36] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:37] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:37] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:37] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:37] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:09:42] [VoiceAssistant] [WARNING] Could not understand audio
+[19:09:42] [VoiceAssistant] [INFO] Listening for command...
+[19:09:50] [VoiceAssistant] [WARNING] Could not understand audio
+[19:09:50] [VoiceAssistant] [INFO] Listening for command...
+[19:10:02] [CursorController] [DEBUG] Mouse down
+[19:10:06] [VoiceAssistant] [WARNING] Could not understand audio
+[19:10:06] [VoiceAssistant] [INFO] Listening for command...
+[19:10:17] [VoiceAssistant] [WARNING] Could not understand audio
+[19:10:17] [VoiceAssistant] [INFO] Listening for command...
+[19:10:24] [VoiceAssistant] [WARNING] Could not understand audio
+[19:10:24] [VoiceAssistant] [INFO] Listening for command...
+[19:10:25] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:27] [VoiceAssistant] [WARNING] Could not understand audio
+[19:10:27] [VoiceAssistant] [INFO] Listening for command...
+[19:10:32] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:32] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:32] [CursorController] [DEBUG] Mouse up
+[19:10:32] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:32] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:32] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:32] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:32] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:32] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:32] [CursorController] [DEBUG] Mouse down
+[19:10:33] [CursorController] [DEBUG] Mouse up
+[19:10:33] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:33] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:33] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:33] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:33] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:33] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:33] [VoiceAssistant] [WARNING] Could not understand audio
+[19:10:33] [VoiceAssistant] [INFO] Listening for command...
+[19:10:45] [VoiceAssistant] [WARNING] Could not understand audio
+[19:10:45] [VoiceAssistant] [INFO] Listening for command...
+[19:10:49] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:49] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:49] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:49] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:49] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:49] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:49] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:49] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:49] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:49] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:49] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:49] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:49] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:50] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:50] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:50] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:50] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:50] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:50] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:50] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:50] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:50] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:50] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:50] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:50] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:50] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:50] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:50] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:51] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:51] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:51] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:51] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:51] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:51] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:51] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:51] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:51] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:51] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:51] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:51] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:51] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:51] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:51] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:57] [VoiceAssistant] [WARNING] Could not understand audio
+[19:10:57] [VoiceAssistant] [INFO] Listening for command...
+[19:10:58] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:58] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:58] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:58] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:58] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:58] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:58] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:10:58] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:01] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:01] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:01] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:01] [VoiceAssistant] [WARNING] Could not understand audio
+[19:11:01] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:01] [VoiceAssistant] [INFO] Listening for command...
+[19:11:01] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:02] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:02] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:02] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:02] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:02] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:04] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:04] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:04] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:04] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:04] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:04] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:04] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:04] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:04] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:04] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:05] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:05] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:05] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:05] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:05] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:05] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:05] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:05] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:05] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:05] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:05] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:05] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:05] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:05] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:05] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:06] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:06] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:06] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:06] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:06] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:06] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:06] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:06] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:06] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:06] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:06] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:06] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:06] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:06] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:06] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:07] [VoiceAssistant] [WARNING] Could not understand audio
+[19:11:08] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:08] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:08] [VoiceAssistant] [INFO] Listening for command...
+[19:11:08] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:08] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:08] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:08] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:08] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:08] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:08] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:08] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:08] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:08] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:08] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:08] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:08] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:09] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:09] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:09] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:09] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:09] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:09] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:09] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:09] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:09] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:09] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:09] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:09] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:09] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:09] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:09] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:10] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:10] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:10] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:10] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:10] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:10] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:10] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:10] [VoiceAssistant] [WARNING] Could not understand audio
+[19:11:10] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:10] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:10] [VoiceAssistant] [INFO] Listening for command...
+[19:11:10] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:10] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:10] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:10] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:10] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:10] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:11] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:11] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:11] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:11] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:11] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:11] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:11] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:11] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:11] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:11] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:11] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:11] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:11] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:11] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:11] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:12] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:12] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:12] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:12] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:12] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:12] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:12] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:12] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:12] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:12] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:12] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:12] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:12] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:12] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:12] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:13] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:13] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:13] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:13] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:13] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:13] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:13] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:13] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:13] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:13] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:13] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:13] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:13] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:13] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:13] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:14] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:14] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:14] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:14] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:14] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:14] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:14] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:14] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:14] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:14] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:14] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:14] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:14] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:14] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:14] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:15] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:15] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:15] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:15] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:15] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:15] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:15] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:15] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:15] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:15] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:15] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:15] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:15] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:15] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:15] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:16] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:16] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:16] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:16] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:16] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:16] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:16] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:16] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:16] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:16] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:16] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:16] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:16] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:16] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:16] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:17] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:17] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:17] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:17] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:17] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:17] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:17] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:17] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:17] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:17] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:17] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:17] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:17] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:17] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:17] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:18] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:18] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:18] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:18] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:18] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:18] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:18] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:18] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:18] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:18] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:18] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:18] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:18] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:18] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:18] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:19] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:19] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:19] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:19] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:19] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:19] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:19] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:19] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:19] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:19] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:19] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:19] [CursorController] [DEBUG] Mouse down
+[19:11:19] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:19] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:19] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:20] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:20] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:20] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:20] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:20] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:20] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:20] [CursorController] [DEBUG] Mouse up
+[19:11:22] [VoiceAssistant] [WARNING] Could not understand audio
+[19:11:22] [VoiceAssistant] [INFO] Listening for command...
+[19:11:28] [VoiceAssistant] [WARNING] Could not understand audio
+[19:11:28] [VoiceAssistant] [INFO] Listening for command...
+[19:11:37] [CursorController] [DEBUG] Mouse down
+[19:11:37] [CursorController] [DEBUG] Mouse down
+[19:11:38] [CursorController] [DEBUG] Mouse up
+[19:11:39] [VoiceAssistant] [WARNING] Could not understand audio
+[19:11:39] [VoiceAssistant] [INFO] Listening for command...
+[19:11:39] [CursorController] [DEBUG] Scrolling: 97
+[19:11:40] [CursorController] [DEBUG] Mouse down
+[19:11:41] [CursorController] [DEBUG] Mouse up
+[19:11:42] [VoiceAssistant] [WARNING] Could not understand audio
+[19:11:42] [VoiceAssistant] [INFO] Listening for command...
+[19:11:42] [CursorController] [DEBUG] Scrolling: -122
+[19:11:43] [CursorController] [DEBUG] Mouse down
+[19:11:43] [CursorController] [DEBUG] Mouse up
+[19:11:44] [CursorController] [DEBUG] Mouse down
+[19:11:45] [CursorController] [DEBUG] Scrolling: 30
+[19:11:46] [CursorController] [DEBUG] Mouse up
+[19:11:46] [VoiceAssistant] [WARNING] Could not understand audio
+[19:11:46] [CursorController] [DEBUG] Mouse down
+[19:11:46] [VoiceAssistant] [INFO] Listening for command...
+[19:11:46] [CursorController] [DEBUG] Mouse up
+[19:11:47] [CursorController] [DEBUG] Scrolling: -35
+[19:11:48] [CursorController] [DEBUG] Cursor activated by left thumb
+[19:11:52] [VoiceAssistant] [WARNING] Could not understand audio
+[19:11:52] [VoiceAssistant] [INFO] Listening for command...
+[19:11:55] [VoiceAssistant] [WARNING] Could not understand audio
+[19:11:55] [VoiceAssistant] [INFO] Listening for command...
+[19:11:58] [VoiceAssistant] [WARNING] Could not understand audio
+[19:11:58] [VoiceAssistant] [INFO] Listening for command...
+[19:12:00] [CursorController] [DEBUG] Mouse down
+[19:12:05] [VoiceAssistant] [WARNING] Could not understand audio
+[19:12:05] [VoiceAssistant] [INFO] Listening for command...
+[19:12:08] [VoiceAssistant] [WARNING] Could not understand audio
+[19:12:08] [VoiceAssistant] [INFO] Listening for command...
+[19:12:12] [VoiceAssistant] [WARNING] Could not understand audio
+[19:12:12] [VoiceAssistant] [INFO] Listening for command...
+[19:12:14] [VoiceAssistant] [WARNING] Could not understand audio
+[19:12:14] [VoiceAssistant] [INFO] Listening for command...
+[19:12:15] [CursorController] [DEBUG] Mouse up
+[19:12:18] [VoiceAssistant] [WARNING] Could not understand audio
+[19:12:18] [VoiceAssistant] [INFO] Listening for command...
+[19:12:22] [JARVIS] [INFO] Shutdown signal received. Stopping JARVIS...
+[19:12:22] [JARVIS] [INFO] Shutting down JARVIS AI System...
+[19:12:22] [VoiceAssistant] [INFO] Cleaning up Voice Assistant...
+[19:12:22] [HandTracker] [INFO] Cleaning up Hand Tracker...
+[19:12:22] [CursorController] [INFO] Cleaning up Cursor Controller...
+[19:12:22] [JARVIS] [INFO] JARVIS AI System shutdown complete.
+[23:02:50] [JARVIS] [INFO] Initializing JARVIS AI System...
+[23:02:50] [JARVIS] [INFO] Loading Voice Assistant module...
+[23:02:51] [VoiceAssistant] [INFO] TTS Engine initialized with voice: com.apple.speech.synthesis.voice.Albert
+[23:02:52] [VoiceAssistant] [INFO] STT Engine initialized
+[23:02:52] [VoiceAssistant] [INFO] TTS loop started
+[23:02:52] [VoiceAssistant] [INFO] STT loop started
+[23:02:52] [VoiceAssistant] [INFO] Voice Assistant initialized
+[23:02:52] [JARVIS] [INFO] Loading Hand Tracking module...
+[23:02:52] [HandTracker] [INFO] Hand Tracker initialized
+[23:02:52] [JARVIS] [INFO] Loading Gesture Recognition module...
+[23:02:52] [GestureRecognizer] [INFO] Gesture Recognizer initialized
+[23:02:52] [JARVIS] [INFO] Loading Cursor Controller module...
+[23:02:52] [CursorController] [INFO] Screen size: 1512x982
+[23:02:52] [CursorController] [INFO] Cursor Controller initialized
+[23:02:52] [JARVIS] [INFO] Loading System Controller module...
+[23:02:52] [SystemController] [INFO] Platform detected: Darwin
+[23:02:52] [SystemController] [INFO] macOS volume control initialized
+[23:02:52] [SystemController] [INFO] System Controller initialized
+[23:02:52] [JARVIS] [INFO] Loading AI Chat Module...
+[23:02:52] [AIChat] [INFO] AI Chat Module initialized
+[23:02:52] [JARVIS] [INFO] Loading Holographic UI...
+[23:02:52] [HolographicUI] [INFO] Holographic UI initialized
+[23:02:52] [JARVIS] [INFO] Loading Jarvis Visuals...
+[23:02:52] [JarvisVisuals] [INFO] Jarvis Visuals initialized
+[23:02:52] [JARVIS] [INFO] JARVIS AI System initialized successfully!
+[23:02:52] [JARVIS] [INFO] Starting JARVIS AI System...
+[23:02:52] [JARVIS] [INFO] Voice assistant thread started
+[23:02:52] [JARVIS] [INFO] Gesture control thread started
+[23:02:52] [VoiceAssistant] [INFO] Listening for command...
+[23:02:52] [JARVIS] [INFO] Entering main processing loop...
+[23:03:03] [CursorController] [INFO] Cursor ACTIVATED
+[23:03:28] [CursorController] [DEBUG] Mouse down
+[23:03:42] [CursorController] [DEBUG] Mouse up
+[23:03:42] [CursorController] [DEBUG] Mouse down
+[23:03:42] [CursorController] [DEBUG] Mouse up
+[23:03:42] [CursorController] [DEBUG] Mouse down
+[23:04:00] [CursorController] [DEBUG] Mouse up
+[23:04:05] [CursorController] [DEBUG] Mouse down
+[23:04:22] [CursorController] [DEBUG] Mouse up
+[23:05:00] [CursorController] [DEBUG] Mouse down
+[23:05:00] [CursorController] [DEBUG] Mouse up
+[23:05:13] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:05:13] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:05:13] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:05:13] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:05:13] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:05:13] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:05:13] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:05:14] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:05:14] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:05:14] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:05:14] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:05:14] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:05:14] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:05:14] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:05:14] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:05:28] [CursorController] [DEBUG] Mouse down
+[23:05:46] [CursorController] [DEBUG] Mouse up
+[23:05:58] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:06:06] [CursorController] [ERROR] Mouse down error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:06:08] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:06:08] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:06:08] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:06:08] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:06:08] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:06:09] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:06:09] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:06:09] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:06:09] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:06:09] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:06:09] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:06:09] [CursorController] [ERROR] Cursor move error: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+[23:06:13] [JARVIS] [INFO] Shutdown signal received. Stopping JARVIS...
+[23:06:13] [JARVIS] [INFO] Shutting down JARVIS AI System...
+[23:06:13] [VoiceAssistant] [INFO] Cleaning up Voice Assistant...
+[23:06:13] [HandTracker] [INFO] Cleaning up Hand Tracker...
+[23:06:13] [CursorController] [INFO] Cleaning up Cursor Controller...
+[23:06:13] [JARVIS] [INFO] JARVIS AI System shutdown complete.
+[23:12:43] [JARVIS] [INFO] Initializing JARVIS AI System...
+[23:12:43] [JARVIS] [INFO] Loading Voice Assistant module...
+[23:12:44] [VoiceAssistant] [INFO] TTS Engine initialized with voice: com.apple.speech.synthesis.voice.Albert
+[23:12:45] [VoiceAssistant] [INFO] STT Engine initialized
+[23:12:45] [VoiceAssistant] [INFO] TTS loop started
+[23:12:45] [VoiceAssistant] [INFO] STT loop started
+[23:12:45] [VoiceAssistant] [INFO] Voice Assistant initialized
+[23:12:45] [JARVIS] [INFO] Loading Hand Tracking module...
+[23:12:45] [HandTracker] [INFO] Hand Tracker initialized
+[23:12:45] [JARVIS] [INFO] Loading Gesture Recognition module...
+[23:12:45] [GestureRecognizer] [INFO] Gesture Recognizer initialized
+[23:12:45] [JARVIS] [INFO] Loading Cursor Controller module...
+[23:12:45] [CursorController] [INFO] Screen size: 1512x982
+[23:12:45] [CursorController] [INFO] Cursor Controller ready
+[23:12:45] [JARVIS] [INFO] Loading System Controller module...
+[23:12:45] [SystemController] [INFO] Platform detected: Darwin
+[23:12:45] [SystemController] [INFO] macOS volume control initialized
+[23:12:45] [SystemController] [INFO] System Controller initialized
+[23:12:45] [JARVIS] [INFO] Loading AI Chat Module...
+[23:12:45] [AIChat] [INFO] AI Chat Module initialized
+[23:12:45] [JARVIS] [INFO] Loading Holographic UI...
+[23:12:45] [HolographicUI] [INFO] Holographic UI initialized
+[23:12:45] [JARVIS] [INFO] Loading Jarvis Visuals...
+[23:12:45] [JarvisVisuals] [INFO] Jarvis Visuals initialized
+[23:12:45] [JARVIS] [INFO] JARVIS AI System initialized successfully!
+[23:12:45] [JARVIS] [INFO] Starting JARVIS AI System...
+[23:12:45] [JARVIS] [INFO] Voice assistant thread started
+[23:12:45] [VoiceAssistant] [INFO] Listening for command...
+[23:12:45] [JARVIS] [INFO] Gesture control thread started
+[23:12:45] [JARVIS] [INFO] Entering main processing loop...
+[23:12:50] [VoiceAssistant] [WARNING] Could not understand audio
+[23:12:51] [VoiceAssistant] [INFO] Listening for command...
+[23:12:53] [VoiceAssistant] [WARNING] Could not understand audio
+[23:12:53] [VoiceAssistant] [INFO] Listening for command...
+[23:12:53] [CursorController] [INFO] Cursor ACTIVATED
+[23:12:59] [VoiceAssistant] [WARNING] Could not understand audio
+[23:12:59] [VoiceAssistant] [INFO] Listening for command...
+[23:13:06] [VoiceAssistant] [WARNING] Could not understand audio
+[23:13:06] [VoiceAssistant] [INFO] Listening for command...
+[23:13:07] [CursorController] [DEBUG] Mouse Down
+[23:13:12] [VoiceAssistant] [WARNING] Could not understand audio
+[23:13:12] [VoiceAssistant] [INFO] Listening for command...
+[23:13:18] [VoiceAssistant] [WARNING] Could not understand audio
+[23:13:18] [VoiceAssistant] [INFO] Listening for command...
+[23:13:25] [VoiceAssistant] [WARNING] Could not understand audio
+[23:13:25] [VoiceAssistant] [INFO] Listening for command...
+[23:13:33] [VoiceAssistant] [WARNING] Could not understand audio
+[23:13:33] [VoiceAssistant] [INFO] Listening for command...
+[23:13:38] [VoiceAssistant] [WARNING] Could not understand audio
+[23:13:38] [VoiceAssistant] [INFO] Listening for command...
+[23:13:44] [VoiceAssistant] [WARNING] Could not understand audio
+[23:13:44] [VoiceAssistant] [INFO] Listening for command...
+[23:13:46] [CursorController] [DEBUG] Mouse Up
+[23:13:48] [VoiceAssistant] [WARNING] Could not understand audio
+[23:13:48] [VoiceAssistant] [INFO] Listening for command...
+[23:13:53] [VoiceAssistant] [WARNING] Could not understand audio
+[23:13:53] [VoiceAssistant] [INFO] Listening for command...
+[23:13:57] [VoiceAssistant] [WARNING] Could not understand audio
+[23:13:57] [VoiceAssistant] [INFO] Listening for command...
+[23:13:59] [VoiceAssistant] [WARNING] Could not understand audio
+[23:13:59] [VoiceAssistant] [INFO] Listening for command...
+[23:14:03] [VoiceAssistant] [WARNING] Could not understand audio
+[23:14:03] [VoiceAssistant] [INFO] Listening for command...
+[23:14:06] [VoiceAssistant] [WARNING] Could not understand audio
+[23:14:07] [VoiceAssistant] [INFO] Listening for command...
+[23:14:09] [CursorController] [DEBUG] Mouse Down
+[23:14:12] [VoiceAssistant] [WARNING] Could not understand audio
+[23:14:12] [VoiceAssistant] [INFO] Listening for command...
+[23:14:16] [VoiceAssistant] [WARNING] Could not understand audio
+[23:14:16] [VoiceAssistant] [INFO] Listening for command...
+[23:14:22] [VoiceAssistant] [WARNING] Could not understand audio
+[23:14:23] [VoiceAssistant] [INFO] Listening for command...
+[23:14:28] [VoiceAssistant] [WARNING] Could not understand audio
+[23:14:28] [VoiceAssistant] [INFO] Listening for command...
+[23:14:32] [CursorController] [DEBUG] Mouse Up
+[23:14:32] [CursorController] [DEBUG] Mouse Down
+[23:14:33] [VoiceAssistant] [WARNING] Could not understand audio
+[23:14:33] [VoiceAssistant] [INFO] Listening for command...
+[23:14:35] [CursorController] [DEBUG] Mouse Up
+[23:14:36] [VoiceAssistant] [WARNING] Could not understand audio
+[23:14:36] [VoiceAssistant] [INFO] Listening for command...
+[23:14:37] [CursorController] [DEBUG] Mouse Down
+[23:14:38] [CursorController] [DEBUG] Mouse Up
+[23:14:40] [CursorController] [DEBUG] Mouse Down
+[23:14:41] [CursorController] [DEBUG] Mouse Up
+[23:14:41] [CursorController] [DEBUG] Mouse Down
+[23:14:42] [CursorController] [DEBUG] Mouse Up
+[23:14:43] [CursorController] [DEBUG] Mouse Down
+[23:14:44] [CursorController] [DEBUG] Mouse Up
+[23:14:46] [CursorController] [DEBUG] Mouse Down
+[23:14:46] [VoiceAssistant] [INFO] Command recognized: radhe radhe film khiladi
+[23:14:46] [JARVIS] [INFO] Voice command received: radhe radhe film khiladi
+[23:14:46] [VoiceAssistant] [INFO] Listening for command...
+[23:14:49] [VoiceAssistant] [WARNING] Could not understand audio
+[23:14:49] [VoiceAssistant] [INFO] Listening for command...
+[23:14:51] [VoiceAssistant] [WARNING] Could not understand audio
+[23:14:51] [VoiceAssistant] [INFO] Listening for command...
+[23:14:54] [VoiceAssistant] [WARNING] Could not understand audio
+[23:14:54] [VoiceAssistant] [INFO] Listening for command...
+[23:14:57] [CursorController] [INFO] Cursor DEACTIVATED
+[23:15:00] [CursorController] [DEBUG] Scrolling -18
+[23:15:00] [CursorController] [DEBUG] Scrolling 52
+[23:15:00] [CursorController] [DEBUG] Scrolling 14
+[23:15:01] [CursorController] [DEBUG] Scrolling -49
+[23:15:01] [CursorController] [DEBUG] Scrolling -55
+[23:15:02] [CursorController] [DEBUG] Scrolling 8
+[23:15:02] [VoiceAssistant] [INFO] Command recognized: mere ko
+[23:15:02] [JARVIS] [INFO] Voice command received: mere ko
+[23:15:02] [VoiceAssistant] [INFO] Listening for command...
+[23:15:02] [CursorController] [DEBUG] Scrolling 78
+[23:15:04] [CursorController] [DEBUG] Scrolling 12
+[23:15:04] [CursorController] [DEBUG] Scrolling -40
+[23:15:04] [CursorController] [DEBUG] Scrolling -38
+[23:15:05] [VoiceAssistant] [WARNING] Could not understand audio
+[23:15:05] [VoiceAssistant] [INFO] Listening for command...
+[23:15:07] [CursorController] [DEBUG] Scrolling 18
+[23:15:07] [CursorController] [DEBUG] Scrolling 10
+[23:15:07] [CursorController] [DEBUG] Scrolling -15
+[23:15:07] [CursorController] [DEBUG] Scrolling -25
+[23:15:08] [CursorController] [DEBUG] Scrolling -28
+[23:15:09] [VoiceAssistant] [WARNING] Could not understand audio
+[23:15:09] [VoiceAssistant] [INFO] Listening for command...
+[23:15:09] [CursorController] [DEBUG] Scrolling 27
+[23:15:11] [CursorController] [DEBUG] Scrolling -73
+[23:15:12] [CursorController] [DEBUG] Scrolling 143
+[23:15:12] [CursorController] [DEBUG] Scrolling -24
+[23:15:12] [CursorController] [DEBUG] Scrolling -43
+[23:15:13] [VoiceAssistant] [WARNING] Could not understand audio
+[23:15:13] [VoiceAssistant] [INFO] Listening for command...
+[23:15:13] [CursorController] [DEBUG] Scrolling -67
+[23:15:15] [CursorController] [DEBUG] Scrolling 116
+[23:15:15] [CursorController] [DEBUG] Scrolling -51
+[23:15:15] [CursorController] [DEBUG] Scrolling -35
+[23:15:17] [CursorController] [DEBUG] Scrolling 97
+[23:15:17] [VoiceAssistant] [WARNING] Could not understand audio
+[23:15:17] [VoiceAssistant] [INFO] Listening for command...
+[23:15:18] [CursorController] [DEBUG] Scrolling -23
+[23:15:18] [CursorController] [DEBUG] Scrolling 13
+[23:15:19] [CursorController] [DEBUG] Scrolling -93
+[23:15:19] [CursorController] [DEBUG] Scrolling 120
+[23:15:20] [VoiceAssistant] [WARNING] Could not understand audio
+[23:15:20] [VoiceAssistant] [INFO] Listening for command...
+[23:15:20] [CursorController] [DEBUG] Scrolling -41
+[23:15:21] [CursorController] [DEBUG] Scrolling 44
+[23:15:23] [VoiceAssistant] [WARNING] Could not understand audio
+[23:15:23] [VoiceAssistant] [INFO] Listening for command...
+[23:15:25] [CursorController] [DEBUG] Scrolling -58
+[23:15:25] [VoiceAssistant] [WARNING] Could not understand audio
+[23:15:26] [VoiceAssistant] [INFO] Listening for command...
+[23:15:27] [CursorController] [DEBUG] Scrolling -91
+[23:15:27] [CursorController] [DEBUG] Scrolling 38
+[23:15:27] [CursorController] [DEBUG] Scrolling 31
+[23:15:28] [CursorController] [DEBUG] Scrolling -8
+[23:15:28] [CursorController] [DEBUG] Scrolling -26
+[23:15:28] [CursorController] [DEBUG] Scrolling 33
+[23:15:28] [CursorController] [DEBUG] Scrolling -59
+[23:15:28] [VoiceAssistant] [WARNING] Could not understand audio
+[23:15:29] [VoiceAssistant] [INFO] Listening for command...
+[23:15:29] [CursorController] [DEBUG] Scrolling 61
+[23:15:29] [CursorController] [DEBUG] Scrolling 25
+[23:15:29] [CursorController] [DEBUG] Scrolling -64
+[23:15:30] [CursorController] [DEBUG] Scrolling -12
+[23:15:30] [CursorController] [DEBUG] Scrolling 18
+[23:15:32] [CursorController] [DEBUG] Scrolling 77
+[23:15:32] [CursorController] [DEBUG] Scrolling -53
+[23:15:32] [CursorController] [DEBUG] Scrolling -45
+[23:15:32] [CursorController] [DEBUG] Scrolling -20
+[23:15:33] [CursorController] [DEBUG] Scrolling 63
+[23:15:34] [CursorController] [DEBUG] Scrolling 59
+[23:15:35] [CursorController] [DEBUG] Scrolling 15
+[23:15:35] [CursorController] [DEBUG] Scrolling -51
+[23:15:35] [CursorController] [DEBUG] Scrolling -44
+[23:15:36] [CursorController] [DEBUG] Scrolling -27
+[23:15:36] [CursorController] [DEBUG] Scrolling -18
+[23:15:36] [CursorController] [DEBUG] Scrolling -47
+[23:15:38] [VoiceAssistant] [INFO] Command recognized: acchi baat acchi baat
+[23:15:38] [JARVIS] [INFO] Voice command received: acchi baat acchi baat
+[23:15:38] [VoiceAssistant] [INFO] Listening for command...
+[23:15:38] [CursorController] [DEBUG] Scrolling 154
+[23:15:38] [CursorController] [DEBUG] Scrolling -41
+[23:15:38] [CursorController] [DEBUG] Scrolling -23
+[23:15:38] [CursorController] [DEBUG] Scrolling -25
+[23:15:38] [CursorController] [DEBUG] Scrolling -17
+[23:15:39] [CursorController] [DEBUG] Scrolling -14
+[23:15:39] [CursorController] [DEBUG] Scrolling -24
+[23:15:39] [CursorController] [DEBUG] Scrolling -17
+[23:15:40] [VoiceAssistant] [WARNING] Could not understand audio
+[23:15:40] [VoiceAssistant] [INFO] Listening for command...
+[23:15:40] [CursorController] [DEBUG] Scrolling 212
+[23:15:41] [CursorController] [DEBUG] Scrolling -69
+[23:15:41] [CursorController] [DEBUG] Scrolling -46
+[23:15:42] [CursorController] [DEBUG] Scrolling -88
+[23:15:42] [CursorController] [DEBUG] Scrolling 27
+[23:15:42] [CursorController] [DEBUG] Scrolling -34
+[23:15:43] [CursorController] [DEBUG] Scrolling 196
+[23:15:43] [VoiceAssistant] [WARNING] Could not understand audio
+[23:15:43] [VoiceAssistant] [INFO] Listening for command...
+[23:15:43] [CursorController] [DEBUG] Scrolling -73
+[23:15:43] [CursorController] [DEBUG] Scrolling -34
+[23:15:44] [CursorController] [DEBUG] Scrolling -45
+[23:15:45] [CursorController] [DEBUG] Scrolling -19
+[23:15:45] [CursorController] [INFO] Cursor ACTIVATED
+[23:15:48] [CursorController] [DEBUG] Mouse Up
+[23:15:50] [VoiceAssistant] [WARNING] Could not understand audio
+[23:15:50] [VoiceAssistant] [INFO] Listening for command...
+[23:15:50] [CursorController] [DEBUG] Mouse Down
+[23:15:53] [CursorController] [DEBUG] Mouse Up
+[23:15:54] [CursorController] [INFO] Cursor DEACTIVATED
+[23:15:54] [VoiceAssistant] [WARNING] Could not understand audio
+[23:15:54] [VoiceAssistant] [INFO] Listening for command...
+[23:15:54] [CursorController] [DEBUG] Scrolling 154
+[23:15:56] [CursorController] [DEBUG] Scrolling -67
+[23:15:58] [VoiceAssistant] [WARNING] Could not understand audio
+[23:15:58] [CursorController] [DEBUG] Scrolling 12
+[23:15:58] [VoiceAssistant] [INFO] Listening for command...
+[23:15:59] [CursorController] [DEBUG] Scrolling 15
+[23:16:00] [VoiceAssistant] [WARNING] Could not understand audio
+[23:16:00] [VoiceAssistant] [INFO] Listening for command...
+[23:16:01] [CursorController] [DEBUG] Scrolling -32
+[23:16:01] [CursorController] [DEBUG] Scrolling -11
+[23:16:02] [CursorController] [DEBUG] Scrolling 122
+[23:16:02] [CursorController] [DEBUG] Scrolling -28
+[23:16:02] [CursorController] [DEBUG] Scrolling 13
+[23:16:04] [CursorController] [DEBUG] Scrolling -43
+[23:16:04] [CursorController] [DEBUG] Scrolling -43
+[23:16:04] [CursorController] [DEBUG] Scrolling 66
+[23:16:05] [VoiceAssistant] [WARNING] Could not understand audio
+[23:16:05] [VoiceAssistant] [INFO] Listening for command...
+[23:16:06] [CursorController] [DEBUG] Scrolling 99
+[23:16:06] [CursorController] [DEBUG] Scrolling -67
+[23:16:07] [CursorController] [DEBUG] Scrolling -16
+[23:16:07] [CursorController] [DEBUG] Scrolling 95
+[23:16:07] [CursorController] [DEBUG] Scrolling 49
+[23:16:08] [VoiceAssistant] [WARNING] Could not understand audio
+[23:16:08] [VoiceAssistant] [INFO] Listening for command...
+[23:16:08] [CursorController] [DEBUG] Scrolling -142
+[23:16:09] [CursorController] [DEBUG] Scrolling -60
+[23:16:09] [CursorController] [DEBUG] Scrolling -16
+[23:16:09] [CursorController] [DEBUG] Scrolling 72
+[23:16:11] [CursorController] [DEBUG] Scrolling 110
+[23:16:11] [CursorController] [DEBUG] Scrolling -35
+[23:16:12] [VoiceAssistant] [WARNING] Could not understand audio
+[23:16:12] [CursorController] [DEBUG] Scrolling -68
+[23:16:12] [VoiceAssistant] [INFO] Listening for command...
+[23:16:14] [CursorController] [DEBUG] Scrolling 8
+[23:16:18] [VoiceAssistant] [WARNING] Could not understand audio
+[23:16:18] [VoiceAssistant] [INFO] Listening for command...
+[23:16:23] [VoiceAssistant] [WARNING] Could not understand audio
+[23:16:23] [VoiceAssistant] [INFO] Listening for command...
+[23:16:31] [CursorController] [DEBUG] Scrolling -31
+[23:16:36] [CursorController] [INFO] Cursor ACTIVATED
+[23:16:37] [VoiceAssistant] [WARNING] Could not understand audio
+[23:16:37] [VoiceAssistant] [INFO] Listening for command...
+[23:16:40] [CursorController] [INFO] Cursor DEACTIVATED
+[23:16:40] [CursorController] [DEBUG] Scrolling 108
+[23:16:41] [VoiceAssistant] [WARNING] Could not understand audio
+[23:16:41] [VoiceAssistant] [INFO] Listening for command...
+[23:16:41] [CursorController] [INFO] Cursor ACTIVATED
+[23:16:46] [VoiceAssistant] [WARNING] Could not understand audio
+[23:16:46] [VoiceAssistant] [INFO] Listening for command...
+[23:16:47] [JARVIS] [INFO] Shutdown signal received. Stopping JARVIS...
+[23:16:47] [JARVIS] [INFO] Shutting down JARVIS AI System...
+[23:16:47] [VoiceAssistant] [INFO] Cleaning up Voice Assistant...
+[23:16:47] [HandTracker] [INFO] Cleaning up Hand Tracker...
+[23:16:47] [CursorController] [INFO] Cleaning up Cursor Controller
+[23:16:47] [JARVIS] [INFO] JARVIS AI System shutdown complete.

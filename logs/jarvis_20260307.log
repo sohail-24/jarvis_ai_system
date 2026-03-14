@@ -1,0 +1,484 @@
+[18:06:01] [JARVIS] [INFO] Initializing JARVIS AI System...
+[18:06:01] [JARVIS] [INFO] Loading Voice Assistant module...
+[18:06:02] [VoiceAssistant] [INFO] TTS Engine initialized with voice: com.apple.speech.synthesis.voice.Albert
+[18:06:10] [VoiceAssistant] [INFO] STT Engine initialized
+[18:06:10] [VoiceAssistant] [INFO] TTS loop started
+[18:06:10] [VoiceAssistant] [INFO] STT loop started
+[18:06:10] [VoiceAssistant] [INFO] Voice Assistant initialized
+[18:06:10] [JARVIS] [INFO] Loading Hand Tracking module...
+[18:06:10] [JARVIS] [ERROR] Failed to initialize modules: module 'mediapipe' has no attribute 'solutions'
+[18:06:20] [JARVIS] [INFO] Initializing JARVIS AI System...
+[18:06:20] [JARVIS] [INFO] Loading Voice Assistant module...
+[18:06:21] [VoiceAssistant] [INFO] TTS Engine initialized with voice: com.apple.speech.synthesis.voice.Albert
+[18:06:22] [VoiceAssistant] [INFO] STT Engine initialized
+[18:06:22] [VoiceAssistant] [INFO] TTS loop started
+[18:06:22] [VoiceAssistant] [INFO] Voice Assistant initialized
+[18:06:22] [VoiceAssistant] [INFO] STT loop started
+[18:06:22] [JARVIS] [INFO] Loading Hand Tracking module...
+[18:06:22] [JARVIS] [ERROR] Failed to initialize modules: module 'mediapipe' has no attribute 'solutions'
+[18:10:10] [JARVIS] [INFO] Initializing JARVIS AI System...
+[18:10:10] [JARVIS] [INFO] Loading Voice Assistant module...
+[18:10:11] [VoiceAssistant] [INFO] TTS Engine initialized with voice: com.apple.speech.synthesis.voice.Albert
+[18:10:12] [VoiceAssistant] [INFO] STT Engine initialized
+[18:10:12] [VoiceAssistant] [INFO] TTS loop started
+[18:10:12] [VoiceAssistant] [INFO] STT loop started
+[18:10:12] [VoiceAssistant] [INFO] Voice Assistant initialized
+[18:10:12] [JARVIS] [INFO] Loading Hand Tracking module...
+[18:10:12] [JARVIS] [ERROR] Failed to initialize modules: module 'mediapipe' has no attribute 'solutions'
+[18:11:34] [JARVIS] [INFO] Initializing JARVIS AI System...
+[18:11:34] [JARVIS] [INFO] Loading Voice Assistant module...
+[18:11:35] [VoiceAssistant] [INFO] TTS Engine initialized with voice: com.apple.speech.synthesis.voice.Albert
+[18:11:36] [VoiceAssistant] [INFO] STT Engine initialized
+[18:11:36] [VoiceAssistant] [INFO] TTS loop started
+[18:11:36] [VoiceAssistant] [INFO] STT loop started
+[18:11:36] [VoiceAssistant] [INFO] Voice Assistant initialized
+[18:11:36] [JARVIS] [INFO] Loading Hand Tracking module...
+[18:11:36] [HandTracker] [INFO] Hand Tracker initialized
+[18:11:36] [JARVIS] [INFO] Loading Gesture Recognition module...
+[18:11:36] [GestureRecognizer] [INFO] Gesture Recognizer initialized
+[18:11:36] [JARVIS] [INFO] Loading Cursor Controller module...
+[18:11:36] [CursorController] [INFO] Screen size: 1512x982
+[18:11:36] [CursorController] [INFO] Cursor Controller initialized
+[18:11:36] [JARVIS] [INFO] Loading System Controller module...
+[18:11:36] [SystemController] [INFO] Platform detected: Darwin
+[18:11:36] [SystemController] [INFO] macOS volume control initialized
+[18:11:36] [SystemController] [INFO] System Controller initialized
+[18:11:36] [JARVIS] [INFO] Loading AI Chat Module...
+[18:11:36] [AIChat] [INFO] AI Chat Module initialized
+[18:11:36] [JARVIS] [INFO] Loading Holographic UI...
+[18:11:36] [HolographicUI] [INFO] Holographic UI initialized
+[18:11:36] [JARVIS] [INFO] Loading Jarvis Visuals...
+[18:11:36] [JarvisVisuals] [INFO] Jarvis Visuals initialized
+[18:11:36] [JARVIS] [INFO] JARVIS AI System initialized successfully!
+[18:11:36] [JARVIS] [INFO] Starting JARVIS AI System...
+[18:11:36] [JARVIS] [INFO] Voice assistant thread started
+[18:11:36] [VoiceAssistant] [INFO] Listening for command...
+[18:11:36] [JARVIS] [INFO] Gesture control thread started
+[18:11:36] [JARVIS] [INFO] Entering main processing loop...
+[18:11:36] [JARVIS] [ERROR] Failed to open webcam!
+[18:12:14] [JARVIS] [INFO] Initializing JARVIS AI System...
+[18:12:14] [JARVIS] [INFO] Loading Voice Assistant module...
+[18:12:15] [VoiceAssistant] [INFO] TTS Engine initialized with voice: com.apple.speech.synthesis.voice.Albert
+[18:12:16] [VoiceAssistant] [INFO] STT Engine initialized
+[18:12:16] [VoiceAssistant] [INFO] TTS loop started
+[18:12:16] [VoiceAssistant] [INFO] STT loop started
+[18:12:16] [VoiceAssistant] [INFO] Voice Assistant initialized
+[18:12:16] [JARVIS] [INFO] Loading Hand Tracking module...
+[18:12:16] [HandTracker] [INFO] Hand Tracker initialized
+[18:12:16] [JARVIS] [INFO] Loading Gesture Recognition module...
+[18:12:16] [GestureRecognizer] [INFO] Gesture Recognizer initialized
+[18:12:16] [JARVIS] [INFO] Loading Cursor Controller module...
+[18:12:16] [CursorController] [INFO] Screen size: 1512x982
+[18:12:16] [CursorController] [INFO] Cursor Controller initialized
+[18:12:16] [JARVIS] [INFO] Loading System Controller module...
+[18:12:16] [SystemController] [INFO] Platform detected: Darwin
+[18:12:16] [SystemController] [INFO] macOS volume control initialized
+[18:12:16] [SystemController] [INFO] System Controller initialized
+[18:12:16] [JARVIS] [INFO] Loading AI Chat Module...
+[18:12:16] [AIChat] [INFO] AI Chat Module initialized
+[18:12:16] [JARVIS] [INFO] Loading Holographic UI...
+[18:12:16] [HolographicUI] [INFO] Holographic UI initialized
+[18:12:16] [JARVIS] [INFO] Loading Jarvis Visuals...
+[18:12:16] [JarvisVisuals] [INFO] Jarvis Visuals initialized
+[18:12:16] [JARVIS] [INFO] JARVIS AI System initialized successfully!
+[18:12:16] [JARVIS] [INFO] Starting JARVIS AI System...
+[18:12:16] [JARVIS] [INFO] Voice assistant thread started
+[18:12:16] [VoiceAssistant] [INFO] Listening for command...
+[18:12:16] [JARVIS] [INFO] Gesture control thread started
+[18:12:16] [JARVIS] [INFO] Entering main processing loop...
+[19:02:53] [JARVIS] [INFO] Initializing JARVIS AI System...
+[19:02:53] [JARVIS] [INFO] Loading Voice Assistant module...
+[19:02:54] [VoiceAssistant] [INFO] TTS Engine initialized with voice: com.apple.speech.synthesis.voice.Albert
+[19:02:55] [VoiceAssistant] [INFO] STT Engine initialized
+[19:02:55] [VoiceAssistant] [INFO] TTS loop started
+[19:02:55] [VoiceAssistant] [INFO] STT loop started
+[19:02:55] [VoiceAssistant] [INFO] Voice Assistant initialized
+[19:02:55] [JARVIS] [INFO] Loading Hand Tracking module...
+[19:02:55] [HandTracker] [INFO] Hand Tracker initialized
+[19:02:55] [JARVIS] [INFO] Loading Gesture Recognition module...
+[19:02:55] [GestureRecognizer] [INFO] Gesture Recognizer initialized
+[19:02:55] [JARVIS] [INFO] Loading Cursor Controller module...
+[19:02:55] [CursorController] [INFO] Screen size: 1512x982
+[19:02:55] [CursorController] [INFO] Cursor Controller initialized
+[19:02:55] [JARVIS] [INFO] Loading System Controller module...
+[19:02:55] [SystemController] [INFO] Platform detected: Darwin
+[19:02:55] [SystemController] [INFO] macOS volume control initialized
+[19:02:55] [SystemController] [INFO] System Controller initialized
+[19:02:55] [JARVIS] [INFO] Loading AI Chat Module...
+[19:02:55] [AIChat] [INFO] AI Chat Module initialized
+[19:02:55] [JARVIS] [INFO] Loading Holographic UI...
+[19:02:55] [HolographicUI] [INFO] Holographic UI initialized
+[19:02:55] [JARVIS] [INFO] Loading Jarvis Visuals...
+[19:02:55] [JarvisVisuals] [INFO] Jarvis Visuals initialized
+[19:02:55] [JARVIS] [INFO] JARVIS AI System initialized successfully!
+[19:02:55] [JARVIS] [INFO] Starting JARVIS AI System...
+[19:02:55] [JARVIS] [INFO] Voice assistant thread started
+[19:02:55] [VoiceAssistant] [INFO] Listening for command...
+[19:02:55] [JARVIS] [INFO] Gesture control thread started
+[19:02:55] [JARVIS] [INFO] Entering main processing loop...
+[19:03:17] [CursorController] [DEBUG] Mouse down
+[19:03:18] [CursorController] [DEBUG] Mouse up
+[19:03:19] [CursorController] [DEBUG] Mouse down
+[19:03:46] [VoiceAssistant] [INFO] Heard: hello
+[19:03:46] [CursorController] [DEBUG] Mouse up
+[19:03:47] [CursorController] [DEBUG] Mouse down
+[19:03:47] [CursorController] [DEBUG] Mouse up
+[19:03:48] [CursorController] [DEBUG] Mouse down
+[19:03:52] [CursorController] [DEBUG] Mouse up
+[19:03:54] [CursorController] [DEBUG] Mouse down
+[19:03:55] [CursorController] [DEBUG] Mouse up
+[19:03:55] [CursorController] [DEBUG] Mouse down
+[19:03:56] [CursorController] [DEBUG] Mouse up
+[19:03:56] [CursorController] [DEBUG] Mouse down
+[19:03:56] [CursorController] [DEBUG] Mouse down
+[19:03:57] [CursorController] [DEBUG] Mouse up
+[19:04:42] [VoiceAssistant] [INFO] Heard: boliye
+[19:04:50] [VoiceAssistant] [INFO] Heard: how are you
+[19:05:06] [JARVIS] [INFO] Shutdown signal received. Stopping JARVIS...
+[19:05:06] [JARVIS] [INFO] Shutting down JARVIS AI System...
+[19:05:06] [VoiceAssistant] [INFO] Cleaning up Voice Assistant...
+[19:05:06] [HandTracker] [INFO] Cleaning up Hand Tracker...
+[19:05:06] [CursorController] [INFO] Cleaning up Cursor Controller...
+[19:05:06] [JARVIS] [INFO] JARVIS AI System shutdown complete.
+[19:18:51] [JARVIS] [INFO] Initializing JARVIS AI System...
+[19:18:51] [JARVIS] [INFO] Loading Voice Assistant module...
+[19:18:52] [VoiceAssistant] [INFO] TTS Engine initialized with voice: com.apple.speech.synthesis.voice.Albert
+[19:18:53] [VoiceAssistant] [INFO] STT Engine initialized
+[19:18:53] [VoiceAssistant] [INFO] TTS loop started
+[19:18:53] [VoiceAssistant] [INFO] STT loop started
+[19:18:53] [VoiceAssistant] [INFO] Voice Assistant initialized
+[19:18:53] [JARVIS] [INFO] Loading Hand Tracking module...
+[19:18:53] [HandTracker] [INFO] Hand Tracker initialized
+[19:18:53] [JARVIS] [INFO] Loading Gesture Recognition module...
+[19:18:53] [GestureRecognizer] [INFO] Gesture Recognizer initialized
+[19:18:53] [JARVIS] [INFO] Loading Cursor Controller module...
+[19:18:53] [CursorController] [INFO] Screen size: 1512x982
+[19:18:53] [CursorController] [INFO] Cursor Controller initialized
+[19:18:53] [JARVIS] [INFO] Loading System Controller module...
+[19:18:53] [SystemController] [INFO] Platform detected: Darwin
+[19:18:53] [SystemController] [INFO] macOS volume control initialized
+[19:18:53] [SystemController] [INFO] System Controller initialized
+[19:18:53] [JARVIS] [INFO] Loading AI Chat Module...
+[19:18:53] [AIChat] [INFO] AI Chat Module initialized
+[19:18:53] [JARVIS] [INFO] Loading Holographic UI...
+[19:18:53] [HolographicUI] [INFO] Holographic UI initialized
+[19:18:53] [JARVIS] [INFO] Loading Jarvis Visuals...
+[19:18:53] [JarvisVisuals] [INFO] Jarvis Visuals initialized
+[19:18:53] [JARVIS] [INFO] JARVIS AI System initialized successfully!
+[19:18:53] [JARVIS] [INFO] Starting JARVIS AI System...
+[19:18:53] [JARVIS] [INFO] Voice assistant thread started
+[19:18:53] [JARVIS] [INFO] Gesture control thread started
+[19:18:53] [VoiceAssistant] [INFO] Listening for command...
+[19:18:53] [JARVIS] [INFO] Entering main processing loop...
+[19:19:02] [VoiceAssistant] [INFO] Heard: 2020
+[19:19:18] [VoiceAssistant] [INFO] Heard: how are you
+[19:19:27] [VoiceAssistant] [INFO] Heard: jarvis
+[19:19:36] [CursorController] [DEBUG] Mouse down
+[19:19:40] [CursorController] [DEBUG] Mouse up
+[19:19:43] [CursorController] [DEBUG] Mouse down
+[19:19:44] [CursorController] [DEBUG] Mouse up
+[19:19:44] [CursorController] [DEBUG] Mouse down
+[19:19:45] [CursorController] [DEBUG] Mouse up
+[19:19:45] [CursorController] [DEBUG] Mouse down
+[19:19:45] [CursorController] [DEBUG] Mouse down
+[19:19:45] [CursorController] [DEBUG] Mouse up
+[19:19:49] [VoiceAssistant] [INFO] Heard: jarvis
+[19:19:55] [VoiceAssistant] [INFO] Heard: how are you
+[19:20:06] [CursorController] [DEBUG] Mouse down
+[19:20:07] [CursorController] [DEBUG] Mouse up
+[19:20:13] [CursorController] [DEBUG] Scrolling: -55
+[19:20:22] [CursorController] [DEBUG] Mouse down
+[19:20:23] [CursorController] [DEBUG] Mouse up
+[19:20:23] [CursorController] [DEBUG] Mouse down
+[19:20:23] [CursorController] [DEBUG] Mouse up
+[19:20:30] [CursorController] [DEBUG] Mouse down
+[19:20:30] [CursorController] [DEBUG] Mouse up
+[19:20:32] [CursorController] [DEBUG] Scrolling: 40
+[19:20:32] [CursorController] [DEBUG] Mouse down
+[19:20:32] [CursorController] [DEBUG] Mouse up
+[19:20:37] [CursorController] [DEBUG] Mouse down
+[19:20:38] [CursorController] [DEBUG] Mouse up
+[19:20:45] [VoiceAssistant] [INFO] Heard: jarvis open whatsapp
+[19:20:59] [VoiceAssistant] [INFO] Heard: jarvis
+[19:21:04] [VoiceAssistant] [INFO] Heard: open youtube
+[19:21:06] [CursorController] [DEBUG] Mouse down
+[19:21:07] [CursorController] [DEBUG] Mouse up
+[19:21:07] [CursorController] [DEBUG] Mouse down
+[19:21:07] [CursorController] [DEBUG] Mouse up
+[19:21:08] [CursorController] [DEBUG] Mouse down
+[19:21:08] [CursorController] [DEBUG] Mouse up
+[19:21:08] [CursorController] [DEBUG] Mouse down
+[19:21:09] [CursorController] [DEBUG] Mouse up
+[19:21:09] [CursorController] [DEBUG] Mouse down
+[19:21:09] [CursorController] [DEBUG] Mouse up
+[19:21:10] [CursorController] [DEBUG] Mouse down
+[19:21:33] [CursorController] [DEBUG] Scrolling: 111
+[19:21:34] [CursorController] [DEBUG] Scrolling: 31
+[19:21:34] [CursorController] [DEBUG] Scrolling: -16
+[19:21:38] [CursorController] [DEBUG] Scrolling: -95
+[19:21:44] [CursorController] [DEBUG] Mouse up
+[19:21:55] [VoiceAssistant] [INFO] Heard: jarvis
+[19:22:31] [JARVIS] [INFO] Shutdown signal received. Stopping JARVIS...
+[19:22:31] [JARVIS] [INFO] Shutting down JARVIS AI System...
+[19:22:31] [VoiceAssistant] [INFO] Cleaning up Voice Assistant...
+[19:22:31] [HandTracker] [INFO] Cleaning up Hand Tracker...
+[19:22:31] [CursorController] [INFO] Cleaning up Cursor Controller...
+[19:22:32] [JARVIS] [INFO] JARVIS AI System shutdown complete.
+[19:38:55] [JARVIS] [INFO] Initializing JARVIS AI System...
+[19:38:55] [JARVIS] [INFO] Loading Voice Assistant module...
+[19:38:55] [VoiceAssistant] [INFO] TTS Engine initialized with voice: com.apple.speech.synthesis.voice.Albert
+[19:38:57] [VoiceAssistant] [INFO] STT Engine initialized
+[19:38:57] [VoiceAssistant] [INFO] TTS loop started
+[19:38:57] [VoiceAssistant] [INFO] STT loop started
+[19:38:57] [VoiceAssistant] [INFO] Voice Assistant initialized
+[19:38:57] [JARVIS] [INFO] Loading Hand Tracking module...
+[19:38:57] [HandTracker] [INFO] Hand Tracker initialized
+[19:38:57] [JARVIS] [INFO] Loading Gesture Recognition module...
+[19:38:57] [GestureRecognizer] [INFO] Gesture Recognizer initialized
+[19:38:57] [JARVIS] [INFO] Loading Cursor Controller module...
+[19:38:57] [CursorController] [INFO] Screen size: 1512x982
+[19:38:57] [CursorController] [INFO] Cursor Controller initialized
+[19:38:57] [JARVIS] [INFO] Loading System Controller module...
+[19:38:57] [SystemController] [INFO] Platform detected: Darwin
+[19:38:57] [SystemController] [INFO] macOS volume control initialized
+[19:38:57] [SystemController] [INFO] System Controller initialized
+[19:38:57] [JARVIS] [INFO] Loading AI Chat Module...
+[19:38:57] [AIChat] [INFO] AI Chat Module initialized
+[19:38:57] [JARVIS] [INFO] Loading Holographic UI...
+[19:38:57] [HolographicUI] [INFO] Holographic UI initialized
+[19:38:57] [JARVIS] [INFO] Loading Jarvis Visuals...
+[19:38:57] [JarvisVisuals] [INFO] Jarvis Visuals initialized
+[19:38:57] [JARVIS] [INFO] JARVIS AI System initialized successfully!
+[19:38:57] [JARVIS] [INFO] Starting JARVIS AI System...
+[19:38:57] [JARVIS] [INFO] Voice assistant thread started
+[19:38:57] [VoiceAssistant] [INFO] Listening for command...
+[19:38:57] [JARVIS] [INFO] Gesture control thread started
+[19:38:57] [JARVIS] [INFO] Entering main processing loop...
+[19:39:05] [CursorController] [DEBUG] Mouse down
+[19:39:08] [VoiceAssistant] [WARNING] Could not understand audio
+[19:39:08] [VoiceAssistant] [INFO] Listening for command...
+[19:39:12] [VoiceAssistant] [WARNING] Could not understand audio
+[19:39:12] [VoiceAssistant] [INFO] Listening for command...
+[19:39:18] [CursorController] [DEBUG] Mouse up
+[19:39:19] [VoiceAssistant] [WARNING] Could not understand audio
+[19:39:19] [VoiceAssistant] [INFO] Listening for command...
+[19:39:19] [CursorController] [DEBUG] Mouse down
+[19:39:20] [CursorController] [DEBUG] Mouse up
+[19:39:20] [CursorController] [DEBUG] Mouse down
+[19:39:21] [CursorController] [DEBUG] Mouse up
+[19:39:22] [CursorController] [DEBUG] Mouse down
+[19:39:23] [CursorController] [DEBUG] Mouse up
+[19:39:27] [VoiceAssistant] [WARNING] Could not understand audio
+[19:39:27] [VoiceAssistant] [INFO] Listening for command...
+[19:39:32] [CursorController] [DEBUG] Mouse down
+[19:39:33] [VoiceAssistant] [WARNING] Could not understand audio
+[19:39:33] [VoiceAssistant] [INFO] Listening for command...
+[19:39:34] [CursorController] [DEBUG] Mouse up
+[19:39:35] [CursorController] [DEBUG] Mouse down
+[19:39:37] [VoiceAssistant] [WARNING] Could not understand audio
+[19:39:37] [VoiceAssistant] [INFO] Listening for command...
+[19:39:38] [CursorController] [DEBUG] Mouse up
+[19:39:41] [VoiceAssistant] [WARNING] Could not understand audio
+[19:39:42] [VoiceAssistant] [INFO] Listening for command...
+[19:39:44] [VoiceAssistant] [WARNING] Could not understand audio
+[19:39:44] [VoiceAssistant] [INFO] Listening for command...
+[19:39:46] [CursorController] [DEBUG] Mouse down
+[19:39:49] [VoiceAssistant] [WARNING] Could not understand audio
+[19:39:49] [VoiceAssistant] [INFO] Listening for command...
+[19:39:53] [VoiceAssistant] [WARNING] Could not understand audio
+[19:39:53] [VoiceAssistant] [INFO] Listening for command...
+[19:39:59] [VoiceAssistant] [WARNING] Could not understand audio
+[19:39:59] [VoiceAssistant] [INFO] Listening for command...
+[19:39:59] [CursorController] [DEBUG] Scrolling: -135
+[19:40:01] [CursorController] [DEBUG] Mouse up
+[19:40:02] [CursorController] [DEBUG] Mouse down
+[19:40:02] [CursorController] [DEBUG] Mouse up
+[19:40:03] [CursorController] [DEBUG] Mouse down
+[19:40:03] [CursorController] [DEBUG] Mouse up
+[19:40:04] [CursorController] [DEBUG] Mouse down
+[19:40:04] [VoiceAssistant] [INFO] Command recognized: jarvis tell me a joke
+[19:40:04] [JARVIS] [INFO] Voice command received: jarvis tell me a joke
+[19:40:04] [JARVIS] [INFO] Processing JARVIS command: jarvis tell me a joke
+[19:40:04] [AIChat] [INFO] Query: tell me a joke
+[19:40:04] [VoiceAssistant] [INFO] Listening for command...
+[19:40:05] [CursorController] [DEBUG] Mouse up
+[19:40:05] [CursorController] [DEBUG] Mouse down
+[19:40:05] [CursorController] [DEBUG] Mouse up
+[19:40:06] [CursorController] [DEBUG] Mouse down
+[19:40:07] [VoiceAssistant] [WARNING] Could not understand audio
+[19:40:07] [VoiceAssistant] [INFO] Listening for command...
+[19:40:08] [CursorController] [DEBUG] Mouse up
+[19:40:08] [CursorController] [DEBUG] Mouse down
+[19:40:09] [CursorController] [DEBUG] Mouse up
+[19:40:10] [VoiceAssistant] [WARNING] Could not understand audio
+[19:40:10] [VoiceAssistant] [INFO] Listening for command...
+[19:40:10] [CursorController] [DEBUG] Mouse down
+[19:40:12] [CursorController] [DEBUG] Mouse up
+[19:40:12] [CursorController] [DEBUG] Mouse down
+[19:40:13] [CursorController] [DEBUG] Mouse up
+[19:40:14] [CursorController] [DEBUG] Mouse down
+[19:40:15] [CursorController] [DEBUG] Mouse up
+[19:40:15] [VoiceAssistant] [WARNING] Could not understand audio
+[19:40:15] [VoiceAssistant] [INFO] Listening for command...
+[19:40:16] [CursorController] [DEBUG] Mouse down
+[19:40:16] [CursorController] [DEBUG] Mouse up
+[19:40:17] [CursorController] [DEBUG] Mouse down
+[19:40:18] [CursorController] [DEBUG] Mouse up
+[19:40:18] [VoiceAssistant] [INFO] Command recognized: open whatsapp
+[19:40:18] [JARVIS] [INFO] Voice command received: open whatsapp
+[19:40:18] [VoiceAssistant] [INFO] Listening for command...
+[19:40:19] [CursorController] [DEBUG] Mouse down
+[19:40:19] [CursorController] [DEBUG] Mouse up
+[19:40:20] [CursorController] [DEBUG] Mouse down
+[19:40:20] [CursorController] [DEBUG] Mouse up
+[19:40:21] [CursorController] [DEBUG] Mouse down
+[19:40:22] [CursorController] [DEBUG] Mouse up
+[19:40:24] [CursorController] [DEBUG] Mouse down
+[19:40:25] [CursorController] [DEBUG] Mouse up
+[19:40:25] [CursorController] [DEBUG] Mouse down
+[19:40:25] [VoiceAssistant] [WARNING] Could not understand audio
+[19:40:25] [VoiceAssistant] [INFO] Listening for command...
+[19:40:25] [CursorController] [DEBUG] Mouse up
+[19:40:34] [CursorController] [DEBUG] Mouse down
+[19:40:34] [CursorController] [DEBUG] Mouse up
+[19:40:34] [VoiceAssistant] [INFO] Command recognized: jarvis open whatsapp
+[19:40:34] [JARVIS] [INFO] Voice command received: jarvis open whatsapp
+[19:40:34] [JARVIS] [INFO] Processing JARVIS command: jarvis open whatsapp
+[19:40:34] [AIChat] [INFO] Query: open whatsapp
+[19:40:34] [VoiceAssistant] [INFO] Listening for command...
+[19:40:36] [CursorController] [DEBUG] Mouse down
+[19:40:37] [CursorController] [DEBUG] Mouse up
+[19:40:37] [VoiceAssistant] [WARNING] Could not understand audio
+[19:40:37] [VoiceAssistant] [INFO] Listening for command...
+[19:40:39] [CursorController] [DEBUG] Mouse down
+[19:40:39] [VoiceAssistant] [WARNING] Could not understand audio
+[19:40:39] [VoiceAssistant] [INFO] Listening for command...
+[19:40:40] [CursorController] [DEBUG] Mouse up
+[19:40:40] [CursorController] [DEBUG] Mouse down
+[19:40:42] [VoiceAssistant] [WARNING] Could not understand audio
+[19:40:42] [VoiceAssistant] [INFO] Listening for command...
+[19:40:45] [CursorController] [DEBUG] Mouse up
+[19:40:46] [VoiceAssistant] [WARNING] Could not understand audio
+[19:40:46] [VoiceAssistant] [INFO] Listening for command...
+[19:40:47] [CursorController] [DEBUG] Mouse down
+[19:40:47] [CursorController] [DEBUG] Mouse up
+[19:40:48] [CursorController] [DEBUG] Mouse down
+[19:40:51] [VoiceAssistant] [INFO] Command recognized: jarvis
+[19:40:51] [JARVIS] [INFO] Voice command received: jarvis
+[19:40:51] [JARVIS] [INFO] Processing JARVIS command: jarvis
+[19:40:51] [AIChat] [INFO] Query: 
+[19:40:51] [VoiceAssistant] [INFO] Listening for command...
+[19:40:56] [VoiceAssistant] [WARNING] Could not understand audio
+[19:40:56] [VoiceAssistant] [INFO] Listening for command...
+[19:40:57] [CursorController] [DEBUG] Mouse up
+[19:40:58] [CursorController] [DEBUG] Mouse down
+[19:40:59] [CursorController] [DEBUG] Mouse up
+[19:41:00] [CursorController] [DEBUG] Mouse down
+[19:41:04] [CursorController] [DEBUG] Mouse up
+[19:41:04] [CursorController] [DEBUG] Mouse down
+[19:41:08] [VoiceAssistant] [WARNING] Could not understand audio
+[19:41:09] [VoiceAssistant] [INFO] Listening for command...
+[19:41:11] [CursorController] [DEBUG] Mouse up
+[19:41:13] [CursorController] [DEBUG] Mouse down
+[19:41:13] [CursorController] [DEBUG] Mouse up
+[19:41:16] [VoiceAssistant] [WARNING] Could not understand audio
+[19:41:16] [VoiceAssistant] [INFO] Listening for command...
+[19:41:17] [CursorController] [DEBUG] Mouse down
+[19:41:23] [CursorController] [DEBUG] Mouse up
+[19:41:24] [VoiceAssistant] [WARNING] Could not understand audio
+[19:41:24] [VoiceAssistant] [INFO] Listening for command...
+[19:41:26] [VoiceAssistant] [WARNING] Could not understand audio
+[19:41:26] [VoiceAssistant] [INFO] Listening for command...
+[19:41:30] [CursorController] [DEBUG] Scrolling: 23
+[19:41:31] [VoiceAssistant] [WARNING] Could not understand audio
+[19:41:31] [VoiceAssistant] [INFO] Listening for command...
+[19:41:32] [CursorController] [DEBUG] Mouse down
+[19:41:33] [VoiceAssistant] [WARNING] Could not understand audio
+[19:41:33] [VoiceAssistant] [INFO] Listening for command...
+[19:41:33] [CursorController] [DEBUG] Mouse up
+[19:41:34] [CursorController] [DEBUG] Mouse down
+[19:41:34] [CursorController] [DEBUG] Mouse up
+[19:41:35] [CursorController] [DEBUG] Mouse down
+[19:41:35] [CursorController] [DEBUG] Mouse up
+[19:41:37] [CursorController] [DEBUG] Mouse down
+[19:41:38] [CursorController] [DEBUG] Scrolling: -39
+[19:41:39] [VoiceAssistant] [WARNING] Could not understand audio
+[19:41:39] [VoiceAssistant] [INFO] Listening for command...
+[19:41:40] [CursorController] [DEBUG] Scrolling: 74
+[19:41:40] [CursorController] [DEBUG] Scrolling: 35
+[19:41:42] [CursorController] [DEBUG] Mouse up
+[19:41:43] [CursorController] [DEBUG] Mouse down
+[19:41:43] [CursorController] [DEBUG] Mouse up
+[19:41:43] [CursorController] [DEBUG] Mouse down
+[19:41:44] [CursorController] [DEBUG] Mouse up
+[19:41:44] [CursorController] [DEBUG] Mouse down
+[19:41:44] [CursorController] [DEBUG] Mouse up
+[19:41:45] [CursorController] [DEBUG] Mouse down
+[19:41:45] [CursorController] [DEBUG] Mouse up
+[19:41:46] [CursorController] [DEBUG] Mouse down
+[19:41:46] [VoiceAssistant] [WARNING] Could not understand audio
+[19:41:46] [CursorController] [DEBUG] Mouse up
+[19:41:46] [VoiceAssistant] [INFO] Listening for command...
+[19:41:51] [VoiceAssistant] [WARNING] Could not understand audio
+[19:41:51] [VoiceAssistant] [INFO] Listening for command...
+[19:41:55] [VoiceAssistant] [WARNING] Could not understand audio
+[19:41:55] [VoiceAssistant] [INFO] Listening for command...
+[19:41:56] [CursorController] [DEBUG] Mouse down
+[19:41:56] [CursorController] [DEBUG] Mouse up
+[19:41:58] [VoiceAssistant] [WARNING] Could not understand audio
+[19:41:58] [VoiceAssistant] [INFO] Listening for command...
+[19:42:00] [VoiceAssistant] [WARNING] Could not understand audio
+[19:42:00] [VoiceAssistant] [INFO] Listening for command...
+[19:42:07] [VoiceAssistant] [WARNING] Could not understand audio
+[19:42:07] [VoiceAssistant] [INFO] Listening for command...
+[19:42:11] [VoiceAssistant] [WARNING] Could not understand audio
+[19:42:11] [VoiceAssistant] [INFO] Listening for command...
+[19:42:13] [CursorController] [DEBUG] Scrolling: 58
+[19:42:14] [VoiceAssistant] [WARNING] Could not understand audio
+[19:42:14] [VoiceAssistant] [INFO] Listening for command...
+[19:42:18] [VoiceAssistant] [WARNING] Could not understand audio
+[19:42:18] [VoiceAssistant] [INFO] Listening for command...
+[19:42:21] [VoiceAssistant] [WARNING] Could not understand audio
+[19:42:21] [VoiceAssistant] [INFO] Listening for command...
+[19:42:22] [CursorController] [DEBUG] Mouse down
+[19:42:25] [VoiceAssistant] [WARNING] Could not understand audio
+[19:42:25] [VoiceAssistant] [INFO] Listening for command...
+[19:42:27] [CursorController] [DEBUG] Mouse up
+[19:42:29] [VoiceAssistant] [WARNING] Could not understand audio
+[19:42:30] [VoiceAssistant] [INFO] Listening for command...
+[19:42:32] [VoiceAssistant] [WARNING] Could not understand audio
+[19:42:33] [VoiceAssistant] [INFO] Listening for command...
+[19:42:35] [VoiceAssistant] [WARNING] Could not understand audio
+[19:42:36] [VoiceAssistant] [INFO] Listening for command...
+[19:42:37] [CursorController] [DEBUG] Mouse down
+[19:42:37] [CursorController] [DEBUG] Mouse up
+[19:42:39] [CursorController] [DEBUG] Mouse down
+[19:42:42] [CursorController] [DEBUG] Scrolling: -195
+[19:42:42] [CursorController] [DEBUG] Scrolling: -43
+[19:42:44] [CursorController] [DEBUG] Scrolling: 19
+[19:42:45] [VoiceAssistant] [WARNING] Could not understand audio
+[19:42:45] [VoiceAssistant] [INFO] Listening for command...
+[19:42:46] [CursorController] [DEBUG] Mouse up
+[19:42:48] [VoiceAssistant] [WARNING] Could not understand audio
+[19:42:49] [VoiceAssistant] [INFO] Listening for command...
+[19:42:54] [VoiceAssistant] [WARNING] Could not understand audio
+[19:42:54] [VoiceAssistant] [INFO] Listening for command...
+[19:42:59] [VoiceAssistant] [WARNING] Could not understand audio
+[19:42:59] [VoiceAssistant] [INFO] Listening for command...
+[19:43:06] [VoiceAssistant] [WARNING] Could not understand audio
+[19:43:06] [VoiceAssistant] [INFO] Listening for command...
+[19:43:11] [VoiceAssistant] [INFO] Command recognized: jarvis open whatsapp
+[19:43:11] [JARVIS] [INFO] Voice command received: jarvis open whatsapp
+[19:43:11] [JARVIS] [INFO] Processing JARVIS command: jarvis open whatsapp
+[19:43:11] [AIChat] [INFO] Query: open whatsapp
+[19:43:11] [VoiceAssistant] [INFO] Listening for command...
+[19:43:18] [VoiceAssistant] [WARNING] Could not understand audio
+[19:43:19] [VoiceAssistant] [INFO] Listening for command...
+[19:43:21] [VoiceAssistant] [WARNING] Could not understand audio
+[19:43:22] [VoiceAssistant] [INFO] Listening for command...
+[19:43:26] [JARVIS] [INFO] Shutdown signal received. Stopping JARVIS...
+[19:43:26] [JARVIS] [INFO] Shutting down JARVIS AI System...
+[19:43:26] [VoiceAssistant] [INFO] Cleaning up Voice Assistant...
+[19:43:26] [HandTracker] [INFO] Cleaning up Hand Tracker...
+[19:43:26] [CursorController] [INFO] Cleaning up Cursor Controller...
+[19:43:26] [JARVIS] [INFO] JARVIS AI System shutdown complete.
