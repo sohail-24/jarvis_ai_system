@@ -100,7 +100,9 @@ class GestureRecognizer:
     def _vision_pro_filter(self, gestures: List[Gesture]) -> List[Gesture]:
 
         if not gestures:
+            self.last_gesture = GestureType.NONE
             self.locked_gesture = GestureType.NONE
+            self.stable_frames = 0
             return []
 
         g = gestures[0]
@@ -152,7 +154,7 @@ class GestureRecognizer:
             )
 
         # --------------------------------------------------------
-        # TWO FINGER → SCROLL
+        # TWO FINGER → VERTICAL SCROLL
         # --------------------------------------------------------
 
         if (
@@ -161,21 +163,17 @@ class GestureRecognizer:
             and not finger_states.get('ring')
             and not finger_states.get('pinky')
         ):
-
-            gap = abs(index_tip[0] - middle_tip[0])
-
-            if gap > 0.04:
-
-                return Gesture(
-                    type=GestureType.TWO_FINGER,
-                    confidence=0.9,
-                    hand_idx=hand_idx,
-                    position=position,
-                    data={
-                        'scroll_y': middle_tip[1],
-                        'hand': handedness
-                    }
-                )
+            scroll_y = (index_tip[1] + middle_tip[1]) / 2.0
+            return Gesture(
+                type=GestureType.TWO_FINGER,
+                confidence=0.9,
+                hand_idx=hand_idx,
+                position=position,
+                data={
+                    'scroll_y': scroll_y,
+                    'hand': handedness
+                }
+            )
 
         # --------------------------------------------------------
         # POINT → CURSOR MOVE
@@ -197,28 +195,35 @@ class GestureRecognizer:
             )
 
         # --------------------------------------------------------
-        # THUMB UP / DOWN
+        # THUMB UP / DOWN (only when other fingers are curled)
         # --------------------------------------------------------
 
-        thumb_state = self._detect_thumb_orientation(landmarks)
+        if (
+            finger_states.get('thumb')
+            and not finger_states.get('index')
+            and not finger_states.get('middle')
+            and not finger_states.get('ring')
+            and not finger_states.get('pinky')
+        ):
+            thumb_state = self._detect_thumb_orientation(landmarks)
 
-        if thumb_state == "up":
+            if thumb_state == "up":
 
-            return Gesture(
-                type=GestureType.THUMB_UP,
-                confidence=0.9,
-                hand_idx=hand_idx,
-                position=position
-            )
+                return Gesture(
+                    type=GestureType.THUMB_UP,
+                    confidence=0.9,
+                    hand_idx=hand_idx,
+                    position=position
+                )
 
-        if thumb_state == "down":
+            if thumb_state == "down":
 
-            return Gesture(
-                type=GestureType.THUMB_DOWN,
-                confidence=0.9,
-                hand_idx=hand_idx,
-                position=position
-            )
+                return Gesture(
+                    type=GestureType.THUMB_DOWN,
+                    confidence=0.9,
+                    hand_idx=hand_idx,
+                    position=position
+                )
 
         return None
 

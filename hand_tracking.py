@@ -339,53 +339,54 @@ class HandTracker:
         return finger_states.get(finger, False)
         
     def draw_landmarks(self, frame: np.ndarray, hand_data: Dict[str, Any],
-                       color: Tuple[int, int, int] = (0, 255, 255)) -> np.ndarray:
+                       color: Tuple[int, int, int] = (255, 255, 0)) -> np.ndarray:
         """
-        Draw hand landmarks on the frame.
-        
+        Draw all 21 hand landmarks and finger/palm connections on the frame.
+
         Args:
             frame: Input frame
             hand_data: Hand tracking data
-            color: Color for drawing
-            
+            color: Connection line color (BGR)
+
         Returns:
-            Frame with landmarks drawn
+            Frame with full hand skeleton landmarks drawn
         """
         output = frame.copy()
-        
+
         if 'landmarks' not in hand_data or not hand_data['landmarks']:
             return output
-            
+
         h, w = frame.shape[:2]
-        
+        mp_hands = getattr(self, "mp_hands", None) or mp.solutions.hands
+        connections = mp_hands.HAND_CONNECTIONS
+        finger_tips = set(getattr(self, "FINGER_TIPS", self.FINGER_TIPS))
+
+        connection_color = color
+        joint_color = (0, 165, 255)   # Orange (BGR) for wrist & joints
+        tip_color = (0, 255, 0)       # Bright Green (BGR) for fingertips
+
         for landmarks in hand_data['landmarks']:
-            # Draw connections
-            
-                
-            
-            # Only show important finger tips
-            important_points = [
-                self.THUMB_TIP,
-                self.INDEX_TIP
-            ]
+            points = [(int(lm[0] * w), int(lm[1] * h)) for lm in landmarks]
 
-            for i, lm in enumerate(landmarks):
+            # Draw all MediaPipe finger & palm connections
+            for start_idx, end_idx in connections:
+                if 0 <= start_idx < len(points) and 0 <= end_idx < len(points):
+                    cv2.line(
+                        output,
+                        points[start_idx],
+                        points[end_idx],
+                        connection_color,
+                        2,
+                        cv2.LINE_AA,
+                    )
 
-                if i not in important_points:
-                    continue
-
-                x = int(lm[0] * w)
-                y = int(lm[1] * h)
-
-                if i == self.INDEX_TIP:
-                    color = (0, 255, 0)   # cursor finger
-                    radius = 10
+            # Draw all 21 landmarks, distinguishing fingertips from joints
+            for i, pt in enumerate(points):
+                if i in finger_tips:
+                    cv2.circle(output, pt, 7, tip_color, -1, cv2.LINE_AA)
                 else:
-                    color = (255, 200, 0) # thumb
-                    radius = 8
+                    cv2.circle(output, pt, 5, joint_color, -1, cv2.LINE_AA)
 
-                cv2.circle(output, (x, y), radius, color, -1)
-                
         return output
         
     def get_distance_between_landmarks(self, hand_idx: int, 

@@ -1,5 +1,18 @@
 venv/
+venv311/
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+*.so
 .env
 .DS_Store
+
+logs/*
+screenshots/*
+
+# Python virtual environments
+/venv*/
+.venv/
+__pycache__/
+*.py[cod]

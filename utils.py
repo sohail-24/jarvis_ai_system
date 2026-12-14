@@ -15,6 +15,17 @@ from dataclasses import dataclass, asdict
 import numpy as np
 
 
+class _ConsoleDiagnosticFilter(logging.Filter):
+    """Filter repetitive diagnostic records from console output while keeping them in file logs."""
+
+    def filter(self, record: logging.LogRecord) -> bool:
+        if record.levelno >= logging.WARNING:
+            return True
+        if "[DIAG]" in record.getMessage():
+            return False
+        return True
+
+
 class Logger:
     """
     Custom logger for JARVIS AI System with formatted output.
@@ -29,7 +40,8 @@ class Logger:
         # Create console handler
         if not self.logger.handlers:
             console_handler = logging.StreamHandler()
-            console_handler.setLevel(logging.DEBUG)
+            console_handler.setLevel(logging.INFO)
+            console_handler.addFilter(_ConsoleDiagnosticFilter())
             
             # Create formatter
             formatter = logging.Formatter(
@@ -39,12 +51,13 @@ class Logger:
             console_handler.setFormatter(formatter)
             self.logger.addHandler(console_handler)
             
-            # File handler for logs
+            # File handler for logs (keeps full DEBUG + [DIAG] details)
             log_dir = "logs"
             os.makedirs(log_dir, exist_ok=True)
             file_handler = logging.FileHandler(
                 f"{log_dir}/jarvis_{datetime.now().strftime('%Y%m%d')}.log"
             )
+            file_handler.setLevel(logging.DEBUG)
             file_handler.setFormatter(formatter)
             self.logger.addHandler(file_handler)
             
@@ -77,10 +90,31 @@ class Config:
     """
     
     # Voice settings
-    voice_rate: int = 150
+    voice_rate: int = 175
     voice_volume: float = 1.0
-    voice_id: Optional[str] = None
+    voice_id: Optional[str] = "com.apple.voice.compact.en-IN.Rishi"
     wake_word: str = "jarvis"
+
+    # AI provider and model selection settings
+    primary_ai_provider: str = "ollama"
+    fallback_ai_provider: str = "omniroute"
+    ollama_base_url: str = "http://localhost:11434"
+    ollama_model: str = "qwen3.5:latest"
+    ollama_devops_model: str = "devops-qwen:v1"
+    ollama_think: bool = False
+    ollama_num_predict: int = 512
+    ollama_voice_num_predict: int = 128
+    ollama_typed_num_predict: int = 256
+    ollama_detailed_num_predict: int = 512
+    ollama_think_num_predict: int = 2048
+    ollama_think_timeout: int = 150
+    ollama_keep_alive: str = "5m"
+    ollama_think_quick_num_predict: int = 1536
+    ollama_think_balanced_num_predict: int = 2048
+    ollama_think_deep_num_predict: int = 3584
+    ollama_history_max_turns: int = 16
+    ollama_history_max_chars: int = 6000
+    timezone: str = "Asia/Kolkata"
     
     # Hand tracking settings
     hand_detection_confidence: float = 0.7
